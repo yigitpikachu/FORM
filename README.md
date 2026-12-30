@@ -7,6 +7,14 @@ FORM, iPhone için SwiftUI ile geliştirilmiş Türkçe bir kuvvet antrenmanı g
 - Program düzenleme, kas haritası, kişisel rekorlar ve ölçüm geçmişi
 - Yerel kayıt ve Dosyalar üzerinden isteğe bağlı yedekleme
 
+<p align="center">
+  <img src="Docs/UpperA.png" width="31%" alt="Upper A antrenman seçimi">
+  <img src="Docs/Set.png" width="31%" alt="Set girişi ve dinlenme sayacı">
+  <img src="Docs/Harita.png" width="31%" alt="Kas haritası ve planlanan setler">
+</p>
+
+Görüntüler simülatörde örnek verilerle oluşturuldu.
+
 ## Kurulum
 
 iOS 26 veya üzeri bir iPhone ya da simülatör ve iOS 26 SDK’sını veya daha yenisini içeren Xcode gerekir. Harici paket bağımlılığı yoktur.
@@ -19,7 +27,10 @@ Fiziksel cihazda çalıştırmak için proje klasöründe `Base.xcconfig` yanın
 
 ```xcconfig
 FORM_APP_ID = com.example.myform
+FORM_GREETING =
 ```
+
+İstersen `FORM_GREETING` alanına karşılama adını yaz. Adını uygulama ayarlarından da değiştirebilirsin.
 
 Xcode’da FORM ve FormLive hedeflerinde aynı geliştirici takımını seç. Canlı Etkinlik uzantısı uygulama kimliğine `.live` ekler. `Local.xcconfig` Git’e dahil edilmez. Mevcut bir kurulumu güncellerken aynı uygulama kimliğini ve takımı koru.
 
